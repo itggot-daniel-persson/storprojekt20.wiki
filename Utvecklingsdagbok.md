@@ -3,3 +3,9 @@
 * Gjort ER diagram
   * Kommit på en många till många relation i diagrammet (kategorier)
   * Skapat tables som Ad, Users och Kategorier
+  * Skapat relations tabell mellan Ads och kategorier
+
+2020-01-23
+* Har skapat restful routes
+* Har börjat koda sida med ett fungerande inloggningssystem
+* Samt registrering av användare
