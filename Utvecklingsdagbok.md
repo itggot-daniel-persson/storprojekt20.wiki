@@ -8,4 +8,4 @@
 2020-01-23
 * Har skapat restful routes
 * Har börjat koda sida med ett fungerande inloggningssystem
-* Samt registrering av användare
+* Samt registrering av användare och validering av registrerings data
