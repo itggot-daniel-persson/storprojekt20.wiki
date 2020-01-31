@@ -12,3 +12,7 @@
 * Har skapat restful routes
 * Har börjat koda sida med ett fungerande inloggningssystem
 * Samt registrering av användare och validering av registrerings data
+
+2020-01-30
+* Har validerat input i "create ad"
+* Lade till dynamiska routes för varje specifik ad. Tex "localhost:4567/ads/4" där 4 = id.
