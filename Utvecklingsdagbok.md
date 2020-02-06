@@ -16,3 +16,8 @@
 2020-01-30
 * Har validerat input i "create ad"
 * Lade till dynamiska routes för varje specifik ad. Tex "localhost:4567/ads/4" där 4 = id.
+
+2020-02-06
+* Fixat så att man kan kolla på andra användares annonser.
+* Fixat så att man bara kan se ads som är publika när man besöker andra sidor.
+* Samt att man kan se både publika och privata annonser när man är på ens egen användar sida.
