@@ -25,3 +25,5 @@
 2020-02-17
 * Fixat css för startsidan och några delsidor.
 * Försökt integrera ett jquery script som selectar flera element från en dropdown meny. (Detta ska användas för att välja flera kategorier)
+* Fixat en helper funktion som kollar om man är inloggad på sidan.
+* Lade till en betyg sammanställare som lägger ihop alla betyg en säljare har och ger ut ett snitt betyg.
