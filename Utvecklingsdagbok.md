@@ -21,3 +21,7 @@
 * Fixat så att man kan kolla på andra användares annonser.
 * Fixat så att man bara kan se ads som är publika när man besöker andra sidor.
 * Samt att man kan se både publika och privata annonser när man är på ens egen användar sida.
+
+2020-02-17
+* Fixat css för startsidan och några delsidor.
+* Försökt integrera ett jquery script som selectar flera element från en dropdown meny. (Detta ska användas för att välja flera kategorier)
