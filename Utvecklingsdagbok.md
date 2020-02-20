@@ -27,3 +27,6 @@
 * Försökt integrera ett jquery script som selectar flera element från en dropdown meny. (Detta ska användas för att välja flera kategorier)
 * Fixat en helper funktion som kollar om man är inloggad på sidan.
 * Lade till en betyg sammanställare som lägger ihop alla betyg en säljare har och ger ut ett snitt betyg.
+2020-02-20
+* Migrerade alla sql förfrågringar till model.rb enligt MVC
+* Flyttade några valideringar till model.rb. (Det finns några kvar att flytta)
