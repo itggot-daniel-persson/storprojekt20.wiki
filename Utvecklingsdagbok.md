@@ -36,6 +36,7 @@
 * Tog bort post route på sökfunktionen och integrerade den i en get route. Pga för stora sökresultat för session cookies att hantera.
 * Implementerade bild fuktionallitet där man kan ladda upp bilder på sitt föremål och spara den på servern i /ads_img/ mapp.
 * Rensade upp lite onödig kod och kommentarer.
+
 2020-03-05
 * Lade till redigerings funktion till annonser. 
 * Flyttade resten av validerings funktionerna från app.rb till model.rb.
