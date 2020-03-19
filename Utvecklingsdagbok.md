@@ -40,3 +40,7 @@
 2020-03-05
 * Lade till redigerings funktion till annonser. 
 * Flyttade resten av validerings funktionerna från app.rb till model.rb.
+
+2020-03-19
+* Lade till så att man kan använda kategorier för sina ads.
+* Skapade en relationstabell för kategorierna.
