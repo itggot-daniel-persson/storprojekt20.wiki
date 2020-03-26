@@ -44,3 +44,8 @@
 2020-03-19
 * Lade till så att man kan använda kategorier för sina ads.
 * Skapade en relationstabell för kategorierna.
+
+2020-03-26
+* Fixade en bugg där en tom kategori krashade sidan när man lade till en ny annons. 
+* Fixade validering när man lämnar omdömen på en annons. Tidigare har man kunnat ändra i html:en och ge ömdöme till vilken person som heslt.
+* Delete fuktionen är uppdaterad så att den tar bort bilder samt tar bort ad_id i kategori relationstabellen.
