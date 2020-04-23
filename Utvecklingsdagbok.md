@@ -51,3 +51,12 @@
 * Delete fuktionen är uppdaterad så att den tar bort bilder samt tar bort ad_id i kategori relationstabellen.
 * Update är också fullt fungerande nu.
 * Hela CRUD är klart. Nästa gång blir det finslip.
+
+2020-04-16
+* Började att implementera yardoc dokumentation. 
+* Lade till att när en sak är såld får den ett märke över sig som visar att den är såld.
+
+2020-04-23
+* Lade till så kategorin en ad har visar sig när man är inne på en specifik ad.
+* Lade till en köp knapp.
+* Fortsatte med yardoc impelemtation. För att yardoc skulle fungera i model.rb behövde jag lägga allt i model.rb som en modul som hette "module Model". Då kan man länka till funktioner i yardoc genom "@see Model#funktion"
