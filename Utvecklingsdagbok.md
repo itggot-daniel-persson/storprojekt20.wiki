@@ -60,3 +60,8 @@
 * Lade till så kategorin en ad har visar sig när man är inne på en specifik ad.
 * Lade till en köp knapp.
 * Fortsatte med yardoc impelemtation. För att yardoc skulle fungera i model.rb behövde jag lägga allt i model.rb som en modul som hette "module Model". Då kan man länka till funktioner i yardoc genom "@see Model#funktion"
+
+2020-04-26
+* Lade till funktionallitet på köp knappen. Nu kan man köpa varor och då syns det en "såld" stämpel direkt på annonsen
+* Lade till en admin sida där admin kan se de senaste transaktionerna och se alla användare på sidan.
+* Yardoc klart
